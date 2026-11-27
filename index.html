@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BURGER &amp; Co. Ташкент — бургеры, завтраки и шаурма с 2014 года</title>
+  <meta name="description" content="BURGER &amp; Co. на Шота Руставели, 28: бургеры, завтраки с 7:30, шаурма, донеры, десерты и авторские чаи. Halal. Заказ доставки через Telegram-бот @burgerandcouzbot.">
+  <meta name="theme-color" content="#0c0b0a">
+  <meta property="og:title" content="BURGER &amp; Co. Ташкент">
+  <meta property="og:description" content="Бургеры, завтраки и шаурма с 2014 года. Шота Руставели, 28. Заказ через Telegram.">
+  <meta property="og:image" content="img/about-burger.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "BURGER & Co. Tashkent",
+    "servesCuisine": ["Burgers", "Breakfast", "Shawarma"],
+    "telephone": "+998557029999",
+    "address": {"@type": "PostalAddress", "streetAddress": "ул. Шота Руставели, 28", "addressLocality": "Ташкент", "addressCountry": "UZ"},
+    "geo": {"@type": "GeoCoordinates", "latitude": 41.292251, "longitude": 69.260988},
+    "sameAs": ["https://instagram.com/burgerandco.tashkent", "https://t.me/ChanelBurgerAndCoTashkent"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#menu">Перейти к меню</a>
+
+  <!-- Вступительная шторка -->
+  <div class="intro" aria-hidden="true">
+    <div class="intro__inner">
+      <img class="intro__logo" src="img/logo.png" alt="" width="496" height="96">
+      <span class="intro__line"></span>
+    </div>
+  </div>
+
+  <!-- Переход между разделами -->
+  <div class="pt" aria-hidden="true" data-pt>
+    <div class="pt__panel pt__panel--gold"></div>
+    <div class="pt__panel pt__panel--dark">
+      <div class="pt__inner">
+        <img class="pt__logo" src="img/logo.png" alt="" width="248" height="48">
+        <span class="pt__label" data-pt-label></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="nav" data-nav>
+    <div class="progress" aria-hidden="true"><span data-progress></span></div>
+    <div class="nav__wrap">
+      <a class="nav__logo" href="#top" aria-label="BURGER &amp; Co. — наверх">
+        <img src="img/logo.png" alt="BURGER &amp; Co. Since 2014" width="248" height="48">
+      </a>
+      <nav class="nav__links" aria-label="Разделы">
+        <a href="#menu" data-link>Меню</a>
+        <a href="#breakfast" data-link>Завтраки</a>
+        <a href="#reviews" data-link>Отзывы</a>
+        <a href="#about" data-link>О нас</a>
+        <a href="#visit" data-link>Как добраться</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__phone" href="tel:+998557029999">+998 55 702 99 99</a>
+        <button class="cart-btn" type="button" data-cart-open aria-label="Корзина, товаров: 0">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 7a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <span class="cart-btn__count" data-cart-count>0</span>
+        </button>
+        <button class="nav__burger" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span></span><span></span><span class="sr">Открыть меню навигации</span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" data-lenis-prevent hidden>
+      <a href="#menu" data-link>Меню</a>
+      <a href="#breakfast" data-link>Завтраки</a>
+      <a href="#reviews" data-link>Отзывы</a>
+      <a href="#about" data-link>О нас</a>
+      <a href="#visit" data-link>Как добраться</a>
+      <a href="tel:+998557029999" class="mobile-menu__phone">+998 55 702 99 99</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__stage" data-burger-stage aria-hidden="true">
+        <canvas class="hero__canvas" data-burger-canvas></canvas>
+        <img class="hero__fallback" src="img/menu/big-burger.webp" alt="" width="640" height="640">
+        <span class="hero__hint">Потяните, чтобы повернуть</span>
+      </div>
+      <div class="wrap hero__wrap">
+        <div class="hero__copy">
+          <p class="hero__place" data-hero-line>Ташкент · Шота Руставели, 28</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="line"><span data-hero-line>Бургеры,</span></span>
+            <span class="line"><span data-hero-line>которые мы готовим</span></span>
+            <span class="line"><span data-hero-line><em>с 2014 года</em></span></span>
+          </h1>
+          <p class="hero__lead" data-hero-line>Булочки, котлеты, лаваш, соусы и десерты — собственного производства. Восемь филиалов в Самарканде и первый — в Ташкенте.</p>
+          <div class="hero__cta" data-hero-line>
+            <a class="btn btn--gold" href="#menu">Смотреть меню</a>
+            <a class="btn btn--ghost" href="https://t.me/burgerandcouzbot" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21.5 4.3 2.9 11.5c-1.1.4-1.1 1.2 0 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.6-1.4Zm-3.8 3.3-8.9 8-.3 3.7-1.6-5 10.4-6.9c.5-.3.9 0 .4.2Z" fill="currentColor"/></svg>
+              Заказать в Telegram
+            </a>
+          </div>
+          <ul class="hero__facts" data-hero-line>
+            <li><b>Halal</b> вся кухня</li>
+            <li><b>7:30</b> начинаем завтраки</li>
+            <li><b>8+1</b> филиалов</li>
+          </ul>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#breakfast" aria-label="Листать вниз"><span></span></a>
+    </section>
+
+    <!-- АНАТОМИЯ: 3D-раскладка бургера при прокрутке -->
+    <section class="anatomy" id="anatomy" data-anatomy aria-labelledby="anat-title">
+      <div class="anatomy__sticky">
+        <div class="anatomy__stage" data-anatomy-stage aria-hidden="true">
+          <canvas class="anatomy__canvas" data-anatomy-canvas></canvas>
+        </div>
+        <div class="wrap anatomy__wrap">
+          <div class="anatomy__copy">
+            <div class="anatomy__step" data-anat-step data-from="-0.1" data-to="0.3">
+              <h2 class="h2" id="anat-title">Анатомия <em>Большого бургера</em></h2>
+              <p class="lead">Листайте вниз — пройдём по всем слоям. Всё, что можно сделать на кухне, мы делаем сами.</p>
+            </div>
+            <div class="anatomy__step" data-anat-step data-from="0.3" data-to="0.78">
+              <p class="anatomy__big">Две котлеты.<br>Двойной чеддер.<br>Своя булочка.</p>
+            </div>
+            <div class="anatomy__step" data-anat-step data-from="0.82" data-to="1.1">
+              <h3 class="anatomy__title">Большой бургер</h3>
+              <p class="lead">Две говяжьи котлеты, двойной чеддер, красный лук, томаты и хрустящий салат.</p>
+              <div class="anatomy__buy">
+                <span class="price">78&nbsp;000<small>сум</small></span>
+                <button class="btn btn--gold" type="button" data-quick-add="big-burger">Добавить в заказ</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="anatomy__labels" aria-hidden="true">
+          <div class="anat-label" data-anat="bun-top"><i></i><b>Булочка с кунжутом</b><span>своя выпечка</span></div>
+          <div class="anat-label" data-anat="cheese"><i></i><b>Чеддер</b><span>два ломтика, тает на котлете</span></div>
+          <div class="anat-label" data-anat="patty"><i></i><b>Котлета из говядины</b><span>своё производство, маринад с натуральными специями</span></div>
+          <div class="anat-label" data-anat="tomato"><i></i><b>Томаты и красный лук</b><span>для сочности и лёгкой остроты</span></div>
+          <div class="anat-label" data-anat="veg"><i></i><b>Огурцы</b><span>для хруста и свежести</span></div>
+          <div class="anat-label" data-anat="bun-bottom"><i></i><b>Нижняя булочка</b><span>держит сок котлеты</span></div>
+        </div>
+        <div class="anatomy__bar" aria-hidden="true"><span></span></div>
+      </div>
+      <ul class="sr">
+        <li>Булочка с кунжутом собственной выпечки</li><li>Чеддер</li><li>Котлета из говядины собственного производства</li>
+        <li>Томаты и красный лук</li><li>Огурцы и салат</li><li>Нижняя булочка</li>
+      </ul>
+    </section>
+
+    <!-- ЗАВТРАКИ -->
+    <section class="breakfast" id="breakfast" aria-labelledby="bf-title">
+      <div class="wrap breakfast__grid">
+        <div class="breakfast__copy">
+          <h2 class="h2" id="bf-title" data-split>Завтраки до полудня</h2>
+          <p class="breakfast__status" data-breakfast-status><span class="dot"></span><span data-status-text>Завтраки подаём с 7:30 до 12:00</span></p>
+          <p class="lead" data-reveal>Шакшука в медной сковороде, английский завтрак, сырники с малиной. Каждый день с 7:30 до 12:00 — в зале и с доставкой.</p>
+          <ul class="bf-list">
+            <li><button type="button" data-open-item="shakshuka-meat"><span>Шакшука с мясом</span><i></i><b>57 000</b></button></li>
+            <li><button type="button" data-open-item="english"><span>Английский завтрак</span><i></i><b>56 000</b></button></li>
+            <li><button type="button" data-open-item="hunter"><span>Завтрак охотника</span><i></i><b>54 000</b></button></li>
+            <li><button type="button" data-open-item="syrniki"><span>Сырники</span><i></i><b>39 000</b></button></li>
+          </ul>
+          <a class="btn btn--gold" href="#menu" data-go-tab="breakfast">Все завтраки</a>
+        </div>
+        <div class="breakfast__media">
+          <figure class="ph ph--a"><img src="img/menu/shakshuka-meat.webp" alt="Шакшука с мясом в медной сковороде" width="800" height="600" loading="lazy"></figure>
+          <figure class="ph ph--b"><img src="img/menu/english.webp" alt="Английский завтрак на тарелке" width="800" height="600" loading="lazy"></figure>
+          <figure class="ph ph--c"><img src="img/menu/syrniki.webp" alt="Сырники с малиной" width="800" height="600" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- МЕНЮ -->
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="menu__head">
+          <h2 class="h2" id="menu-title" data-split>Меню</h2>
+          <label class="search">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <span class="sr">Поиск по меню</span>
+            <input type="search" placeholder="Найти блюдо" autocomplete="off" data-search>
+          </label>
+        </div>
+      </div>
+      <div class="tabs" data-tabs-bar>
+        <div class="wrap">
+          <div class="tabs__scroller">
+            <div class="tabs__list" role="tablist" aria-label="Категории меню" data-tabs></div>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="subtabs" role="tablist" aria-label="Напитки" data-subtabs hidden></div>
+        <p class="menu__note" data-cat-note></p>
+        <div class="menu__panel" role="tabpanel" data-panel aria-live="polite"></div>
+        <div class="extras" data-extras hidden></div>
+      </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="reviews" id="reviews" aria-labelledby="rev-title">
+      <div class="wrap reviews__head">
+        <h2 class="h2" id="rev-title" data-split>Что говорят гости</h2>
+        <a class="rating" href="https://yandex.uz/maps/org/64890042585/reviews/" target="_blank" rel="noopener" aria-label="Рейтинг 5,0 на Яндекс Картах, 776 оценок — открыть все отзывы">
+          <span class="rating__num">5,0</span>
+          <span class="rating__meta"><span class="stars" aria-hidden="true">★★★★★</span><span>776 оценок · 663 отзыва</span><span class="rating__src">Яндекс Карты</span></span>
+        </a>
+      </div>
+      <div class="marquee" data-marquee>
+        <div class="marquee__row" data-reviews-row="0"></div>
+        <div class="marquee__row marquee__row--rev" data-reviews-row="1"></div>
+      </div>
+      <div class="wrap reviews__cta">
+        <a class="btn btn--ghost" href="https://yandex.uz/maps/org/64890042585/reviews/" target="_blank" rel="noopener">Все отзывы на Яндекс Картах</a>
+        <a class="btn btn--ghost" href="https://2gis.uz/tashkent/geo/69.260988%2C41.292251" target="_blank" rel="noopener">Оставить отзыв в 2GIS</a>
+      </div>
+    </section>
+
+    <!-- О НАС -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about__photo" aria-hidden="true" data-parallax>
+        <img src="img/about-burger.webp" alt="" width="1280" height="898" loading="lazy">
+      </div>
+      <div class="wrap about__wrap">
+        <div class="about__copy">
+          <h2 class="h2" id="about-title" data-split>Первые, кто привёз культуру бургеров в Самарканд</h2>
+          <p class="lead" data-reveal>Наша история началась в 2014 году. Больше десяти лет мы развиваем культуру настоящих бургеров и премиального фастфуда, сохраняя фирменный вкус и высокие стандарты качества.</p>
+          <p data-reveal>Теперь BURGER &amp; Co. и в Ташкенте: мы привезли в столицу многолетний опыт, фирменные рецепты и подход к качеству, за который нас выбирают гости.</p>
+          <dl class="stats">
+            <div><dt>2014</dt><dd>год основания</dd></div>
+            <div><dt>8</dt><dd>филиалов в Самарканде</dd></div>
+            <div><dt>1</dt><dd>первый в Ташкенте</dd></div>
+          </dl>
+          <p class="made">Своё производство: <span>булочки</span> <span>котлеты</span> <span>лаваш</span> <span>соусы</span> <span>десерты</span></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="band" aria-hidden="true" data-band>
+      <div class="band__track" data-band-track>
+        <span>Burger &amp; Co.</span><i>✦</i><span>Since 2014</span><i>✦</i><span>Halal</span><i>✦</i><span>Своё производство</span><i>✦</i><span>Ташкент · Самарканд</span><i>✦</i>
+        <span>Burger &amp; Co.</span><i>✦</i><span>Since 2014</span><i>✦</i><span>Halal</span><i>✦</i><span>Своё производство</span><i>✦</i><span>Ташкент · Самарканд</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ЗАКАЗ -->
+    <section class="order" id="order" aria-labelledby="order-title">
+      <div class="wrap order__grid">
+        <div>
+          <h2 class="h2" id="order-title" data-split>Заказ через Telegram за минуту</h2>
+          <p class="lead" data-reveal>Соберите корзину прямо на сайте — заказ уйдёт в наш бот @burgerandcouzbot, оператор подтвердит его и сообщит время доставки.</p>
+          <div class="order__cta">
+            <button class="btn btn--gold" type="button" data-cart-open>Открыть корзину</button>
+            <a class="btn btn--ghost" href="tel:+998557029999">Позвонить: +998 55 702 99 99</a>
+          </div>
+        </div>
+        <ol class="steps">
+          <li><span class="steps__n">1</span><div><h3>Выберите блюда</h3><p>Добавляйте позиции из любых вкладок меню — корзина сохранится.</p></div></li>
+          <li><span class="steps__n">2</span><div><h3>Укажите адрес</h3><p>Доставка или самовывоз с Шота Руставели, 28.</p></div></li>
+          <li><span class="steps__n">3</span><div><h3>Отправьте в Telegram</h3><p>Заказ уходит в бот, оператор подтверждает его в чате.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ЛОКАЦИЯ -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap">
+        <h2 class="visit__address" id="visit-title" data-split>Шота Руставели, <em>28</em></h2>
+        <div class="visit__grid">
+          <div class="visit__info">
+            <p class="lead">Ждём в зале с самого утра — завтраки с 7:30. А если не по пути, привезём доставкой по Ташкенту.</p>
+            <dl class="visit__dl">
+              <div><dt>Телефон</dt><dd><a href="tel:+998557029999">+998 55 702 99 99</a></dd></div>
+              <div><dt>Завтраки</dt><dd>каждый день, 7:30–12:00</dd></div>
+              <div><dt>Telegram</dt><dd><a href="https://t.me/burgerandco" target="_blank" rel="noopener">@burgerandco</a> — поддержка</dd></div>
+            </dl>
+            <div class="visit__btns">
+              <a class="btn btn--gold" href="https://yandex.uz/maps/org/64890042585/?ll=69.260988%2C41.292251&z=17" target="_blank" rel="noopener">Маршрут в Яндекс Картах</a>
+              <a class="btn btn--ghost" href="https://2gis.uz/tashkent/geo/69.260988%2C41.292251" target="_blank" rel="noopener">Маршрут в 2GIS</a>
+            </div>
+          </div>
+          <div class="map">
+            <div class="map__switch" role="tablist" aria-label="Карта">
+              <span class="map__pill" data-map-pill></span>
+              <button type="button" role="tab" aria-selected="true" data-map="yandex">Яндекс Карты</button>
+              <button type="button" role="tab" aria-selected="false" data-map="2gis">2GIS</button>
+            </div>
+            <div class="map__frame" data-map-frame>
+              <iframe title="BURGER &amp; Co. на Яндекс Картах" data-map-src="yandex"
+                data-src="https://yandex.uz/map-widget/v1/?ll=69.260988%2C41.292251&z=17&oid=64890042585&ol=biz&theme=dark"
+                loading="lazy" allowfullscreen></iframe>
+              <div class="map__dg" data-map-src="2gis" hidden role="region" aria-label="BURGER &amp; Co. в 2GIS"></div>
+              <div class="map__placeholder" data-map-placeholder>
+                <span>Загружаем карту…</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <h2 class="h2" id="faq-title" data-split>Частые вопросы</h2>
+        <div class="faq__list">
+          <details>
+            <summary>Какое мясо вы используете для бургеров?</summary>
+            <p>Только свежее мясо высшего качества от проверенных поставщиков. Котлеты делаем сами, вся кухня — halal.</p>
+          </details>
+          <details>
+            <summary>Есть ли у вас вегетарианское меню?</summary>
+            <p>Да: салаты, закуски из картофеля и сыра, десерты, авторские чаи и кофе. Уточните у оператора — подскажем варианты без мяса.</p>
+          </details>
+          <details>
+            <summary>Какого размера порции?</summary>
+            <p>Бургеры стандартного размера, но с сытными ингредиентами. Если хочется больше — берите Большой или BBQ Big бургер с двумя котлетами.</p>
+          </details>
+          <details>
+            <summary>Как вы маринуете мясо?</summary>
+            <p>Мясо маринуется в собственных соусах с натуральными специями и травами.</p>
+          </details>
+          <details>
+            <summary>Как заказать доставку?</summary>
+            <p>Соберите корзину на сайте и отправьте заказ в Telegram-бот @burgerandcouzbot или позвоните в колл-центр: +998 55 702 99 99.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo.png" alt="BURGER &amp; Co. Since 2014" width="248" height="48" loading="lazy">
+        <p>Бургеры, завтраки, шаурма и авторские чаи. Halal.</p>
+      </div>
+      <ul class="footer__links">
+        <li><a href="https://t.me/burgerandcouzbot" target="_blank" rel="noopener">Бот для заказа</a></li>
+        <li><a href="https://t.me/ChanelBurgerAndCoTashkent" target="_blank" rel="noopener">Telegram-канал</a></li>
+        <li><a href="https://instagram.com/burgerandco.tashkent/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://t.me/burgerandco" target="_blank" rel="noopener">Служба поддержки</a></li>
+      </ul>
+      <div class="footer__contact">
+        <a href="tel:+998557029999">+998 55 702 99 99</a>
+        <span>Ташкент, ул. Шота Руставели, 28</span>
+      </div>
+    </div>
+    <div class="wrap footer__base"><span>© 2026 BURGER &amp; Co. Tashkent</span><span>Since 2014</span></div>
+  </footer>
+
+  <!-- Плавающая панель корзины (мобильные) -->
+  <button class="cartbar" type="button" data-cart-open data-cartbar hidden>
+    <span class="cartbar__count" data-cartbar-count>0</span>
+    <span>Корзина</span>
+    <b data-cartbar-total>0 сум</b>
+  </button>
+
+  <!-- Карточка блюда -->
+  <div class="sheet" data-dish hidden>
+    <div class="sheet__backdrop" data-dish-close></div>
+    <div class="dish" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="dish-name" tabindex="-1">
+      <button class="icon-btn dish__close" type="button" data-dish-close aria-label="Закрыть">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+      <div class="dish__media"><img data-dish-img alt="" width="640" height="640"></div>
+      <div class="dish__body">
+        <p class="dish__uz" data-dish-uz></p>
+        <h3 class="dish__name" id="dish-name" data-dish-name></h3>
+        <p class="dish__desc" data-dish-desc></p>
+        <div class="sizes" data-dish-sizes role="radiogroup" aria-label="Размер"></div>
+        <div class="dish__foot">
+          <div class="dish__price" data-dish-price></div>
+          <div class="dish__actions" data-dish-actions></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Корзина -->
+  <div class="sheet sheet--side" data-cart hidden>
+    <div class="sheet__backdrop" data-cart-close></div>
+    <aside class="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+      <header class="cart__head">
+        <h3 id="cart-title">Ваш заказ</h3>
+        <button class="icon-btn" type="button" data-cart-close aria-label="Закрыть корзину">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+      <div class="cart__scroll" data-lenis-prevent>
+        <ul class="cart__items" data-cart-items></ul>
+        <div class="cart__empty" data-cart-empty>
+          <p>Корзина пока пуста.</p>
+          <button class="btn btn--ghost" type="button" data-cart-close data-go-tab="burgers">Выбрать бургер</button>
+        </div>
+        <form class="checkout" data-checkout novalidate>
+          <fieldset class="seg">
+            <legend class="sr">Способ получения</legend>
+            <label><input type="radio" name="mode" value="delivery" checked><span>Доставка</span></label>
+            <label><input type="radio" name="mode" value="pickup"><span>Самовывоз</span></label>
+          </fieldset>
+          <div class="field">
+            <label for="f-name">Имя</label>
+            <input id="f-name" name="name" autocomplete="name" required>
+            <p class="field__err" data-err="name"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone">Телефон</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998" required>
+            <p class="field__err" data-err="phone"></p>
+          </div>
+          <div class="field" data-address-field>
+            <label for="f-address">Адрес доставки</label>
+            <input id="f-address" name="address" autocomplete="street-address" placeholder="Улица, дом, квартира, ориентир">
+            <p class="field__err" data-err="address"></p>
+          </div>
+          <div class="field">
+            <label for="f-comment">Комментарий</label>
+            <textarea id="f-comment" name="comment" rows="2" placeholder="Например: без лука, приборы на двоих"></textarea>
+          </div>
+        </form>
+      </div>
+      <footer class="cart__foot" data-cart-foot>
+        <div class="cart__total"><span>Итого</span><b data-cart-total>0 сум</b></div>
+        <button class="btn btn--gold btn--wide" type="submit" form="" data-checkout-submit>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21.5 4.3 2.9 11.5c-1.1.4-1.1 1.2 0 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.6-1.4Zm-3.8 3.3-8.9 8-.3 3.7-1.6-5 10.4-6.9c.5-.3.9 0 .4.2Z" fill="currentColor"/></svg>
+          <span data-submit-label>Отправить заказ в Telegram</span>
+        </button>
+        <p class="cart__hint">Доставка оплачивается по тарифу курьера. Оператор подтвердит заказ в Telegram.</p>
+      </footer>
+      <div class="cart__done" data-cart-done hidden>
+        <div class="done-mark" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 27l7 7 15-16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 data-done-title>Заказ готов к отправке</h3>
+        <p data-done-text></p>
+        <div class="cart__done-actions" data-done-actions></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+
+  <script src="vendor/lenis.min.js"></script>
+  <script src="vendor/motion.js"></script>
+  <script src="https://telegram.org/js/telegram-web-app.js" async></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/reviews-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/burger3d.bundle.js"></script>
+</body>
+</html>
